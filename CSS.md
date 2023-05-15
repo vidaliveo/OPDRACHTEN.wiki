@@ -1,1 +1,1 @@
-CSS
+Met CSS bepaal je hoe je website eruit ziet. Je leert onder andere hoe je kleuren, teksten, achtergronden en animaties kunt stylen. Extra aandacht wordt besteed aan het bouwen van een schaalbare layout aan de hand van flexbox en grid.
