@@ -1,1 +1,1 @@
-HTML
+Met HTML leg je de basis van elke website. In deze cursus leer je alles dat je nodig hebt om correct gestructureerde pagina’s op te bouwen: teksten, lijsten, hyperlinks, afbeeldingen, tabellen, metagegevens, formulieren en meer.
