@@ -1,1 +1,1 @@
-JavaScript
+In deze cursus maak je kennis met het moderne JavaScript van nu. Je leert hoe je JavaScript kunt gebruiken om je website interactief te maken, maar ook hoe je kunt communiceren met externe bronnen om real-time informatie op te halen.
