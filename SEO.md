@@ -1,1 +1,1 @@
-SEO
+Search Engine Optimization (SEO) is van groot belang voor elke openbare website die een groot publiek wil bereiken. In deze cursus leer je alles wat je op technisch niveau kunt doen om je website goed vindbaar te maken binnen zoekmachines.
