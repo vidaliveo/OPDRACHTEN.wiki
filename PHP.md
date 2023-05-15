@@ -1,1 +1,1 @@
-PHP
+PHP is al verreweg de meest gebruikte back-end programmeertaal op het web. Je leert alle fundamenten van deze taal opdat je zelf dynamische applicaties kunt bouwen. Ook duik je in het objectgeoriënteerd programmeren (OOP).
